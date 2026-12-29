@@ -1,4 +1,4 @@
-# 토목공사 시방서 작성기
+# 시방서 작성기
 
 [Windows x64 설치 파일 다운로드](https://mmmc06.github.io/civil-spec-studio-releases/?download=1) · [버전별 배포 내역](https://github.com/mmmc06/civil-spec-studio-releases/releases)
 
